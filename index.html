@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Blog Website</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                <i class="fa-solid fa-book-open"></i>
+                <h2>MyBlog</h2>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#create">Create Blog</a></li>
+                <li><a href="#blogs">Blogs</a></li>
+            </ul>
+
+            <button id="themeBtn">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+
+        </nav>
+    </header>
+
+    <!-- ================= HERO SECTION ================= -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <h1>Share Your Stories With The World</h1>
+
+            <p>
+                Create beautiful blog posts, edit them anytime,
+                search instantly, and save everything locally.
+            </p>
+
+            <a href="#create" class="hero-btn">
+                Start Writing
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- ================= CREATE BLOG ================= -->
+
+    <section class="create-blog" id="create">
+
+        <h2>Create New Blog</h2>
+
+        <div class="blog-form">
+
+            <input
+                type="text"
+                id="title"
+                placeholder="Blog Title"
+            >
+
+            <input
+                type="text"
+                id="author"
+                placeholder="Author Name"
+            >
+
+            <select id="category">
+
+                <option value="">Choose Category</option>
+
+                <option>Technology</option>
+
+                <option>Programming</option>
+
+                <option>Travel</option>
+
+                <option>Education</option>
+
+                <option>Food</option>
+
+                <option>Lifestyle</option>
+
+            </select>
+
+            <textarea
+                id="content"
+                rows="8"
+                placeholder="Write your blog here..."
+            ></textarea>
+
+            <button id="saveBtn">
+                Publish Blog
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ================= SEARCH ================= -->
+
+    <section class="search-section">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search Blog..."
+        >
+
+        <select id="filterCategory">
+
+            <option value="All">
+                All Categories
+            </option>
+
+            <option>Technology</option>
+
+            <option>Programming</option>
+
+            <option>Travel</option>
+
+            <option>Education</option>
+
+            <option>Food</option>
+
+            <option>Lifestyle</option>
+
+        </select>
+
+    </section>
+
+    <!-- ================= BLOG POSTS ================= -->
+
+    <section class="blogs-section" id="blogs">
+
+        <h2>Latest Blogs</h2>
+
+        <div id="blogContainer">
+
+            <!-- Blog Cards will appear here -->
+
+        </div>
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div class="footer-content">
+
+            <h3>MyBlog</h3>
+
+            <p>
+                A simple blog website built with HTML, CSS and JavaScript.
+            </p>
+
+            <div class="social-icons">
+
+                <a href="#">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fab fa-instagram"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fab fa-x-twitter"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+
+            </div>
+
+            <p class="copyright">
+                © 2026 MyBlog. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- ================= SCRIPT ================= -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>

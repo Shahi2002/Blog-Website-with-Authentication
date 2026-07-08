@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BlogSpace | Dashboard</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+
+        <h2>📖 BlogSpace</h2>
+
+    </div>
+
+    <div class="header-right">
+
+        <span id="welcomeUser">
+
+            Welcome
+
+        </span>
+
+        <button id="logoutBtn">
+
+            Logout
+
+        </button>
+
+    </div>
+
+</header>
+
+
+<section class="top-section">
+
+    <div class="card">
+
+        <h3>Total Posts</h3>
+
+        <h1 id="totalPosts">
+
+            0
+
+        </h1>
+
+    </div>
+
+    <button
+        id="newPostBtn"
+        class="btn">
+
+        + New Post
+
+    </button>
+
+</section>
+
+
+<section class="search-section">
+
+    <input
+
+        type="text"
+
+        id="searchInput"
+
+        placeholder="Search posts...">
+
+</section>
+
+
+<section
+    id="postsContainer"
+    class="posts-container">
+
+    <!-- JavaScript will generate blog cards -->
+
+</section>
+
+
+<!-- ===============================
+        CREATE / EDIT MODAL
+================================ -->
+
+<div
+    id="postModal"
+    class="modal">
+
+<div class="modal-content">
+
+<h2 id="modalTitle">
+
+Create Blog
+
+</h2>
+
+<form id="postForm">
+
+<input
+
+type="hidden"
+
+id="postId">
+
+<div class="input-group">
+
+<label>
+
+Title
+
+</label>
+
+<input
+
+type="text"
+
+id="title"
+
+required>
+
+</div>
+
+<div class="input-group">
+
+<label>
+
+Content
+
+</label>
+
+<textarea
+
+id="content"
+
+rows="8"
+
+required></textarea>
+
+</div>
+
+<button
+class="btn"
+type="submit">
+
+Save Post
+
+</button>
+
+<button
+
+type="button"
+
+id="closeModal"
+
+class="cancel-btn">
+
+Cancel
+
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+
+<!-- ===============================
+          VIEW POST MODAL
+================================ -->
+
+<div
+
+id="viewModal"
+
+class="modal">
+
+<div class="modal-content">
+
+<h2 id="viewTitle">
+
+Blog Title
+
+</h2>
+
+<p id="viewDate">
+
+Date
+
+</p>
+
+<hr>
+
+<p id="viewContent">
+
+Content
+
+</p>
+
+<button
+
+id="closeView"
+
+class="btn">
+
+Close
+
+</button>
+
+</div>
+
+</div>
+
+<script src="js/blog.js"></script>
+
+</body>
+
+</html>
